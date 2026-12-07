@@ -19,11 +19,11 @@
   "dependencies": {
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "styled-components": "6.6.0"
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
-    "sanity": "6.20.0",
+    "sanity": "6.25.0",
     "typescript": "7.0.2",
-    "vite": "8.3.4"
+    "vite": "8.4.0"
   }
 }
